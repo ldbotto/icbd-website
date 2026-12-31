@@ -245,5 +245,7 @@ button.baby:hover:not(:disabled){background:#ffe1e6}.baby[aria-pressed=true]{bac
 @media(prefers-reduced-motion:no-preference){.baby{transition:background .15s}.coins i{transition:background .2s}}
 .two.wide{grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr))}
 .mapq{gap:12px 40px}.mapq .stem{margin:0}.mapq .r{padding-top:4px}
-@media(min-width:680px){.mapq{grid-template:'p t' auto 'p r' 1fr/minmax(0,5fr) minmax(0,6fr)}.mapq .mapbox{grid-area:p}.mapq .t{grid-area:t}.mapq .r{grid-area:r}.land .mapq{grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:12px 24px}}
+@media(min-width:680px){.mapq{grid-template:'p t' auto 'p r' 1fr/minmax(0,5fr) minmax(0,6fr)}.mapq .mapbox{grid-area:p;align-self:start}.mapq .t{grid-area:t}.mapq .r{grid-area:r}.land .mapq{grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:12px 24px}}
 .hero svg.k{background:#eef4f5;border-radius:7px;width:30px;height:30px;padding:2px}.hero .legend .k.baby{width:28px;height:28px}
+/* first page: below 1200px the map takes the whole column, so that the markers do not cover the hospitals */
+@media(min-width:680px) and (max-width:1199px){.land .mapq{grid-template:'t' auto 'p' auto 'r' auto/minmax(0,1fr)}.land .mapq .mapbox{max-width:400px;margin:0}.land .legend{grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}}
