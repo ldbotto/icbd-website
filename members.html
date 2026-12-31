@@ -34,7 +34,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-79bb3942e891885f9f7af119cd221462.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-ffd74634b6ca1c149a6d3a6c2b88a0d0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6c568240f9fcde1114865ab5476c2275.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -130,10 +130,14 @@ ul.task-list li input[type="checkbox"] {
 
 <!-- To change a program: edit its text between <details ...> and </details>. Keep the headings, the lines that start with a colon, and the spaces at the start of the other lines.
 To fill in a program marked "Details to come": copy a complete block and change the text. -->
-<section id="members" class="level1 band top">
+<div class="band top with-globe">
+<section id="members" class="level1">
 <h1>Members</h1>
 <p>The ICBDSR is a voluntary network of birth defect programs around the world. Its 42 member programs count the children born with congenital conditions, study these conditions, and share what they learn.</p>
 </section>
+<div class="globe-map"></div>
+<script defer="" src="globe.js"></script>
+</div>
 <div class="band members">
 <div class="find" hidden="">
 <label for="find">Find a program</label><input id="find" type="search" placeholder="Country, name or word"><button type="button" id="all">Open all</button>
@@ -1390,7 +1394,7 @@ To fill in a program marked "Details to come": copy a complete block and change 
   const label = () => { all.textContent = document.querySelector('details.member:not([open])') ? 'Open all' : 'Close all'; };
   all.onclick = () => { const open = all.textContent === 'Open all'; list.forEach(m => { m.open = open; }); label(); };
   list.forEach(m => m.addEventListener('toggle', label));
-  const jump = () => { const m = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (m && m.matches('details.member')) { m.open = true; m.scrollIntoView(); } };
+  const jump = () => { const m = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (m && m.hidden) { find.value = ''; find.oninput(); } if (m && m.matches('.member')) { if (m.matches('details')) m.open = true; m.scrollIntoView(); } };
   addEventListener('hashchange', jump); jump();
   addEventListener('beforeprint', () => list.forEach(m => { m.open = true; }));
 }
