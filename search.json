@@ -4,7 +4,7 @@
     "href": "index.html#see",
     "title": "ICBD",
     "section": "First, make it visible",
-    "text": "First, make it visible\n\n\nA birth defect that nobody records stays invisible. ICBD brings together the data of programs in the ICBDSR network, checks and organizes them, and shares them in one report.\nHere is one of its 48 conditions. Each dot is a program. Together they recorded 5,896 cases of spina bifida among 13 million births.\n\nSpina bifida in 31 programs, 2015 to 2020Cases per 10,000 births. Some programs report fewer years.Point to a dot, or tap it, to see the program.See the numbers as a table\n\nRead the differences with care: many come from how programs find and define cases, not from the true frequency. Source: ICBDSR 2024 report.\n\n\n2024 report\nThe original report, by condition and by program, with each program’s methods and comments.\nRead the report\n\n\n2024 data viewer\nThe same programs in interactive maps and charts. Choose a condition, a region or a program.\nOpen the data viewer\n\n\nOther key sources of birth defect data\nHow many of these cases could be prevented?"
+    "text": "First, make it visible\n\n\nA birth defect that nobody records stays invisible. ICBD brings together the data of programs in the ICBDSR network, checks and organizes them, and shares them in one report.\nHere is one of its 48 conditions. Each dot is a program. Together they recorded 5,896 cases of spina bifida among 13 million births.\n\nSpina bifida in 31 programs, 2015 to 2020Cases per 10,000 births. Some programs report fewer years.Point to a dot, or tap it, to see the program.See the numbers as a table\n\nRead the differences with care: many come from how programs find and define cases, not from the true frequency. Source: ICBDSR 2024 report.\n\n\n2024 report\nThe original report, by condition and by program, with each program’s methods and comments.\nRead the report\n\n\n2024 data viewer\nThe same programs in interactive maps and charts. Choose a condition, a region or a program.\nOpen the data viewer\n\n\nMore data, and other key sources\nHow many of these cases could be prevented?"
   },
   {
     "objectID": "index.html#prevent",
@@ -87,15 +87,8 @@
     "objectID": "resources.html#data",
     "href": "resources.html#data",
     "title": "ICBD",
-    "section": "Data and reports",
-    "text": "Data and reports\nFrom the ICBDSR network:\n\n2024 report: 31 programs, by condition and by program, with the programs’ own comments\n2024 data viewer: the same programs in interactive maps and charts (the data may be incomplete or unverified)\nEarlier annual reports, 2003 to 2014\nMembers directory"
-  },
-  {
-    "objectID": "resources.html#data-sources",
-    "href": "resources.html#data-sources",
-    "title": "ICBD",
-    "section": "Key sources of birth defect data",
-    "text": "Key sources of birth defect data\nWorldwide\n\nWHO fact sheet on congenital disorders: the main global facts, causes and prevention\nWHO data portal: indicators of maternal, newborn and child health, by country\nUN child mortality estimates: deaths from congenital anomalies and other causes, by country\nIHME Global Burden of Disease: estimates of cases, deaths and disability since 1990\nModell Global Database (MGDb): estimates of congenital disorders where local data are lacking\nOrphanet: rare diseases, their classification and genes; Orphadata has prevalence files to download\nGlobal Fortification Data Exchange: which countries fortify food with folic acid and other nutrients\n\nEurope and North America\n\nEUROCAT: prevalence of congenital anomalies in European registries\nCongenital Anomalies in Canada: national prevalence and trends\nCDC data and statistics: national estimates for the United States\nNBDPN data tables: counts and prevalence from state programs in the United States\nMarch of Dimes PeriStats: birth defects and perinatal health in the United States, by state\n\nMethods differ between sources. Check how cases were defined and found before you compare numbers."
+    "section": "Data",
+    "text": "Data\nReports, tools and sources are on the Data page:\n\n2024 report and data viewer, from the ICBDSR network\nPEACE, to estimate what could be prevented\n12 key sources of birth defect data, worldwide and by region\nMembers directory, on the ICBDSR website"
   },
   {
     "objectID": "resources.html#awareness",
@@ -103,6 +96,20 @@
     "title": "ICBD",
     "section": "Awareness",
     "text": "Awareness\n\nWorld Birth Defects Day, every year on 3 March\nChallenge, messages and images for the day, from ICBD"
+  },
+  {
+    "objectID": "activities.html#world-birth-defects-day",
+    "href": "activities.html#world-birth-defects-day",
+    "title": "ICBD",
+    "section": "World Birth Defects Day",
+    "text": "World Birth Defects Day\n3 March 2027\nA day to raise awareness of birth defects, held every year. Take our seven-question challenge, or use the ideas, messages and images we have prepared for programs and hospitals.\nTake part"
+  },
+  {
+    "objectID": "activities.html#online-course",
+    "href": "activities.html#online-course",
+    "title": "ICBD",
+    "section": "Online course",
+    "text": "Online course\nOngoing, self-paced\nA course on congenital conditions surveillance and prevention for clinicians, epidemiologists and public health professionals, in English and Spanish. It was developed by ICBD, supported in part by CDC’s National Center on Birth Defects and Developmental Disabilities through an agreement with the Task Force for Global Health.\nTopics include the newborn examination, selected major conditions, congenital infections, medications and exposures that can cause congenital conditions, and a short course on microcephaly.\nCourse details on the ICBDSR website"
   },
   {
     "objectID": "about.html#what-we-do",
@@ -133,18 +140,25 @@
     "text": "Contact"
   },
   {
-    "objectID": "activities.html#world-birth-defects-day",
-    "href": "activities.html#world-birth-defects-day",
+    "objectID": "data.html#reports",
+    "href": "data.html#reports",
     "title": "ICBD",
-    "section": "World Birth Defects Day",
-    "text": "World Birth Defects Day\n3 March 2027\nA day to raise awareness of birth defects, held every year. Take our seven-question challenge, or use the ideas, messages and images we have prepared for programs and hospitals.\nTake part"
+    "section": "Data from the network",
+    "text": "Data from the network\nThe 2024 report covers 31 programs, 48 conditions and 13 million births from 2015 to 2020 (fewer years for some programs). You can read it or explore it.\n\n\n\n\n2024 report\nThe original report. See one condition in all programs, or one program with its methods and comments.\nBy condition By program\n\n\n\n\n\n2024 data viewer\nThe same programs in interactive maps and charts. The data may be incomplete or unverified.\nOpen the data viewer\n\n\n\n\nBefore you compare programs\nMany differences come from how programs work, not from the true frequency. For each program, check:\n\nwhether it covers a whole population or only some hospitals\nwhether it includes stillbirths and terminations of pregnancy\nhow many sources it uses to find cases, and of what kind\n\n\nEarlier years: annual reports from 2003 to 2014. Who the programs are: the 42 members."
   },
   {
-    "objectID": "activities.html#online-course",
-    "href": "activities.html#online-course",
+    "objectID": "data.html#prevention",
+    "href": "data.html#prevention",
     "title": "ICBD",
-    "section": "Online course",
-    "text": "Online course\nOngoing, self-paced\nA course on congenital conditions surveillance and prevention for clinicians, epidemiologists and public health professionals, in English and Spanish. It was developed by ICBD, supported in part by CDC’s National Center on Birth Defects and Developmental Disabilities through an agreement with the Task Force for Global Health.\nTopics include the newborn examination, selected major conditions, congenital infections, medications and exposures that can cause congenital conditions, and a short course on microcephaly.\nCourse details on the ICBDSR website"
+    "section": "From data to prevention",
+    "text": "From data to prevention\nPEACE estimates how many cases are attributable to low folate, smoking, diabetes or obesity, and how many could be prevented.\nStart from published figures for 237 countries and areas, or enter your own.\nOpen PEACE About PEACE"
+  },
+  {
+    "objectID": "data.html#data-sources",
+    "href": "data.html#data-sources",
+    "title": "ICBD",
+    "section": "Other key sources",
+    "text": "Other key sources\nMethods differ between sources too. Check how cases were defined and found before you compare numbers.\n\n\nWorldwide\n\nWHO fact sheet on congenital disorders: the main global facts, causes and prevention\nWHO data portal: indicators of maternal, newborn and child health, by country\nUN child mortality estimates: deaths from congenital anomalies and other causes, by country\nIHME Global Burden of Disease: estimates of cases, deaths and disability since 1990\nModell Global Database (MGDb): estimates of congenital disorders where local data are lacking\nOrphanet: rare diseases, their classification and genes; Orphadata has prevalence files to download\nGlobal Fortification Data Exchange: which countries fortify food with folic acid and other nutrients\n\n\n\nEurope and North America\n\nEUROCAT: prevalence of congenital anomalies in European registries\nCongenital Anomalies in Canada: national prevalence and trends\nCDC data and statistics: national estimates for the United States\nNBDPN data tables: counts and prevalence from state programs in the United States\nMarch of Dimes PeriStats: birth defects and perinatal health in the United States, by state"
   },
   {
     "objectID": "tools.html#spot",

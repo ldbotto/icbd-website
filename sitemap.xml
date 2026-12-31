@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.icbdcenter.org/index.html</loc>
-    <lastmod>2026-12-31T22:46:16.434Z</lastmod>
+    <lastmod>2026-12-31T23:30:56.265Z</lastmod>
   </url>
   <url>
     <loc>https://www.icbdcenter.org/members.html</loc>
@@ -10,15 +10,19 @@
   </url>
   <url>
     <loc>https://www.icbdcenter.org/resources.html</loc>
-    <lastmod>2026-12-31T21:21:27.081Z</lastmod>
+    <lastmod>2026-12-31T23:35:26.978Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.icbdcenter.org/activities.html</loc>
+    <lastmod>2026-12-31T19:44:56.472Z</lastmod>
   </url>
   <url>
     <loc>https://www.icbdcenter.org/about.html</loc>
     <lastmod>2026-12-31T21:16:52.358Z</lastmod>
   </url>
   <url>
-    <loc>https://www.icbdcenter.org/activities.html</loc>
-    <lastmod>2026-12-31T19:44:56.472Z</lastmod>
+    <loc>https://www.icbdcenter.org/data.html</loc>
+    <lastmod>2026-12-31T23:30:56.259Z</lastmod>
   </url>
   <url>
     <loc>https://www.icbdcenter.org/tools.html</loc>
