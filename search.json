@@ -84,11 +84,18 @@
     "text": "Training\n\nOnline course on surveillance and prevention (ICBD and ICBDSR)"
   },
   {
-    "objectID": "resources.html#data-and-reports",
-    "href": "resources.html#data-and-reports",
+    "objectID": "resources.html#data",
+    "href": "resources.html#data",
     "title": "ICBD",
     "section": "Data and reports",
-    "text": "Data and reports\n\n2024 birth defects report, interactive demo (31 programs, 48 conditions; data may be incomplete or unverified)\nICBDSR annual reports\nICBDSR members directory"
+    "text": "Data and reports\nFrom the ICBDSR network:\n\n2024 report: 31 programs, by condition and by program, with the programs’ own comments\n2024 data viewer: the same programs in interactive maps and charts (the data may be incomplete or unverified)\nEarlier annual reports, 2003 to 2014\nMembers directory"
+  },
+  {
+    "objectID": "resources.html#data-sources",
+    "href": "resources.html#data-sources",
+    "title": "ICBD",
+    "section": "Key sources of birth defect data",
+    "text": "Key sources of birth defect data\nWorldwide\n\nWHO fact sheet on congenital disorders: the main global facts, causes and prevention\nWHO data portal: indicators of maternal, newborn and child health, by country\nUN child mortality estimates: deaths from congenital anomalies and other causes, by country\nIHME Global Burden of Disease: estimates of cases, deaths and disability since 1990\nModell Global Database (MGDb): estimates of congenital disorders where local data are lacking\nOrphanet: rare diseases, their classification and genes; Orphadata has prevalence files to download\nGlobal Fortification Data Exchange: which countries fortify food with folic acid and other nutrients\n\nEurope and North America\n\nEUROCAT: prevalence of congenital anomalies in European registries\nCongenital Anomalies in Canada: national prevalence and trends\nCDC data and statistics: national estimates for the United States\nNBDPN data tables: counts and prevalence from state programs in the United States\nMarch of Dimes PeriStats: birth defects and perinatal health in the United States, by state\n\nMethods differ between sources. Check how cases were defined and found before you compare numbers."
   },
   {
     "objectID": "resources.html#awareness",
@@ -102,7 +109,7 @@
     "href": "about.html#what-we-do",
     "title": "ICBD",
     "section": "What we do",
-    "text": "What we do\nWe work so that every child with a congenital condition is counted, and every health worker is prepared to help.\n\n\nWe work with the programs\nThe birth defect programs of the ICBDSR hold the data, the experience and the local knowledge. As the network’s Study Center, we support their work and learn from it.\n\n\nWe help show the impact\nThe programs’ data reveal how often congenital conditions occur across countries. We help make that work visible and useful. Our tool PEACE estimates how many cases could be prevented.\n\n\nWe build knowledge and skills\nOur online course, in English and Spanish, covers surveillance and prevention. With Spot, Describe, Code, health workers practice recognizing, describing and coding the conditions they see in newborns."
+    "text": "What we do\nWe work so that every child with a congenital condition is seen, and every health worker is prepared to help.\n\n\nWe work with the programs\nThe birth defect programs of the ICBDSR hold the data, the experience and the local knowledge. As the network’s Study Center, we support their work and learn from it.\n\n\nWe help show the impact\nThe programs’ data reveal how often congenital conditions occur across countries. We help make that work visible and useful. Our tool PEACE estimates how many cases could be prevented.\n\n\nWe build knowledge and skills\nOur online course, in English and Spanish, covers surveillance and prevention. With Spot, Describe, Code, health workers practice recognizing, describing and coding the conditions they see in newborns."
   },
   {
     "objectID": "about.html#the-icbdsr",
@@ -186,7 +193,7 @@
     "href": "world-birth-defects-day.html#messages",
     "title": "ICBD",
     "section": "Copy a message",
-    "text": "Copy a message\nFor social media, email or a newsletter. Change the text as you like, and add the name of your program.\n\n\n\n3 March is World Birth Defects Day. Every year, an estimated 8 million babies are born with a birth defect. Counting them well is the first step to better care and prevention. #WorldBDDay #ForEveryBaby\n\n\n\n\n\n\n\n“Was it something I did?” Many parents ask this question. They deserve a kind and accurate answer, and no blame. #WorldBDDay #AwarenessWithoutStigma\n\n\n\n\n\n\n\nThe neural tube closes within four weeks of conception, often before a woman knows that she is pregnant. That is why folic acid matters before pregnancy. #WorldBDDay #ForEveryBaby\n\n\n\n\n\n\n\nMilk comes out of a newborn’s nose during a feed. Where do you look first? Take the seven-question challenge from the International Center on Birth Defects: https://www.icbdcenter.org/world-birth-defects-day.html #WorldBDDay\n\n\n\n\n\n\nSource of the estimate: World Health Organization (WHO). The hashtags are those of World Birth Defects Day 2027."
+    "text": "Copy a message\nFor social media, email or a newsletter. Change the text as you like, and add the name of your program.\n\n\n\n3 March is World Birth Defects Day. Every year, an estimated 8 million babies are born with a birth defect. Making these conditions visible is the first step to better care and prevention. #WorldBDDay #ForEveryBaby\n\n\n\n\n\n\n\n“Was it something I did?” Many parents ask this question. They deserve a kind and accurate answer, and no blame. #WorldBDDay #AwarenessWithoutStigma\n\n\n\n\n\n\n\nThe neural tube closes within four weeks of conception, often before a woman knows that she is pregnant. That is why folic acid matters before pregnancy. #WorldBDDay #ForEveryBaby\n\n\n\n\n\n\n\nMilk comes out of a newborn’s nose during a feed. Where do you look first? Take the seven-question challenge from the International Center on Birth Defects: https://www.icbdcenter.org/world-birth-defects-day.html #WorldBDDay\n\n\n\n\n\n\nSource of the estimate: World Health Organization (WHO). The hashtags are those of World Birth Defects Day 2027."
   },
   {
     "objectID": "world-birth-defects-day.html#images",

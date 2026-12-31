@@ -78,7 +78,7 @@ document.querySelectorAll('.globe-map').forEach(box => {
     run = requestAnimationFrame(f);
   }
   const mark = () => { box.querySelectorAll('[data-g]').forEach(b => b.setAttribute('aria-pressed', b.dataset.g === region)); pins.forEach((b, i) => b.classList.toggle('on', i === chosen)); };
-  const start = () => { told.innerHTML = '<p><strong>42 programs count these children.</strong> Turn the globe, or choose a region and then a country.</p>'; };
+  const start = () => { told.innerHTML = '<p><strong>42 programs help make birth defects visible.</strong> Turn the globe, or choose a region and then a country.</p>'; };
   function toRegion(k) {
     if (k === 'all') { region = k; chosen = -1; mark(); go(...HOME); return start(); }
     const r = REGIONS[k], P = PLACES.filter(p => p[1] === k); region = k; chosen = -1; mark(); go(r[1], r[2], r[3]);
