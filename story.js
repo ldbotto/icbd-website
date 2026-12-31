@@ -1,0 +1,14 @@
+/* Spina bifida by program, ICBDSR 2024 report, table "Spina bifida": [program, cases per 10,000 births, 95% interval] */
+{
+const D = [['Colombia, Bogotá',.6,.3,1],['New Zealand',1.8,1.2,2.5],['Colombia, Cali',2,1,3.5],['Malta',2.2,.7,5.2],['Israel',2.8,2.1,3.6],['Slovak Republic',2.8,2.3,3.4],['Italy, Tuscany',2.9,2.1,3.9],['Italy, Campania',3,2.2,4],['Canada, national',3.3,3,3.6],['Italy, Emilia-Romagna',3.3,2.6,4.2],['Chile',3.4,2.8,4],['Sweden',3.4,3,3.9],['Costa Rica',3.5,3,4.1],['United States, Texas',3.6,3.3,3.8],['Canada, Alberta',3.7,3.1,4.5],['Italy, Veneto',4,3,5.2],['Italy, Lombardy',4.1,1.3,9.6],['Finland',4.2,3.5,5.1],['Czech Republic',4.7,4,5.4],['United States, Iowa',4.8,3.7,6],['Germany, Saxony-Anhalt',4.9,3.7,6.5],['France, Paris',5.4,4.2,6.7],['Netherlands, northern',5.5,4.1,7.2],['Argentina',5.6,5.2,5.9],['England',5.9,5.6,6.3],['France, Rhône-Alpes',6.1,5.3,7],['France, Brittany',6.5,5.4,7.8],['Iran, Tabriz',7.7,5.2,11.1],['Ukraine',9.8,8.2,11.7],['South America (ECLAMC)',12,10.8,13.2],['Mexico',12.8,8.8,17.8]];
+const f = document.querySelector('.dots');
+if (f) {
+  const W = innerWidth < 640 ? 360 : 640, r = W < 400 ? 8.5 : 12, x = v => 14 + v / 14 * (W - 28), put = [];
+  const dots = D.map((d, i) => { let k = 0; const X = x(d[1]), at = () => (k % 2 ? 1 : -1) * Math.ceil(k / 2); while (put.some(p => Math.hypot(p[0] - X, p[1] - at()) < 2 * r + 1)) k++; const Y = at(); /* nearest free place above or below the line */ put.push([X, Y]); return `<circle data-i="${i}" cx="${X}" cy="${Y}" r="${r}"/>`; }).join('');
+  const top = Math.min(...put.map(p => p[1])) - r - 4, base = Math.max(...put.map(p => p[1])) + r + 12, fs = W < 400 ? 13 : 14;
+  f.querySelector('.plot').innerHTML = `<svg viewBox="0 ${top} ${W} ${base + 30 - top}" role="img" aria-label="Dot chart. Most programs report between 2 and 7 cases per 10,000 births; the lowest is 0.6 and the highest 12.8."><path d="M0 ${base}H${W}" stroke="#4a6167"/>${[0, 2, 4, 6, 8, 10, 12, 14].map(v => `<path d="M${x(v)} ${base}v5" stroke="#4a6167"/><text x="${x(v)}" y="${base + 22}" font-size="${fs}" text-anchor="middle">${v}</text>`).join('')}${dots}</svg>`;
+  f.querySelector('.tbl').innerHTML = `<table><tr><th>Program</th><th>Per 10,000 births</th><th>95% interval</th></tr>${D.map(d => `<tr><td>${d[0]}</td><td>${d[1].toFixed(1)}</td><td>${d[2].toFixed(1)} to ${d[3].toFixed(1)}</td></tr>`).join('')}</table>`;
+  const cs = [...f.querySelectorAll('circle')], show = e => { const c = e.target.closest('circle'); if (!c) return; cs.forEach(o => o.classList.toggle('on', o === c)); const d = D[c.dataset.i]; f.querySelector('.read').textContent = `${d[0]}: ${d[1].toFixed(1)} per 10,000 births (95% interval ${d[2].toFixed(1)} to ${d[3].toFixed(1)})`; };
+  f.querySelector('.plot').addEventListener('pointerover', show); f.querySelector('.plot').addEventListener('click', show);
+}
+}
