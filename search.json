@@ -28,11 +28,18 @@
     "text": "Who we are\nICBD works with the birth defect programs of the ICBDSR to show the impact of congenital conditions on children and families, and helps health workers gain the knowledge and skills to reduce it.\nMore about ICBD"
   },
   {
-    "objectID": "resources.html#handbooks-and-training",
-    "href": "resources.html#handbooks-and-training",
+    "objectID": "resources.html#toolkit",
+    "href": "resources.html#toolkit",
     "title": "ICBD",
-    "section": "Handbooks and training",
-    "text": "Handbooks and training\n\nBirth defects surveillance: quick reference handbook of selected congenital anomalies and infections (WHO, 2020)\nOnline course on surveillance and prevention (ICBD and ICBDSR)"
+    "section": "Birth defects surveillance toolkit",
+    "text": "Birth defects surveillance toolkit\nGuides, training slides and a sample form for programs that count and describe congenital conditions, from WHO, CDC and the ICBDSR.\n\nQuick reference handbook of selected congenital anomalies and infections (2020; PDF, 7.7 MB)\nManual for programme managers, second edition (2020; PDF, 4.6 MB)\nTraining: facilitator’s guide, second edition (2024; PDF, 6.2 MB)\nTraining slides for the facilitator’s guide, modules 1 to 3 (PowerPoint, 2.1 MB)\nTraining slides for the facilitator’s guide, modules 4 to 7 (PDF, 7.6 MB)\nSample abstraction form, Appendix G of the manual (PDF to fill in, 0.2 MB). Please do not send completed forms to ICBD.\n\nThe handbook, manual and facilitator’s guide are © World Health Organization, under the licence CC BY-NC-SA 3.0 IGO. WHO pages: handbook, manual, facilitator’s guide and slides."
+  },
+  {
+    "objectID": "resources.html#training",
+    "href": "resources.html#training",
+    "title": "ICBD",
+    "section": "Training",
+    "text": "Training\n\nOnline course on surveillance and prevention (ICBD and ICBDSR)"
   },
   {
     "objectID": "resources.html#data-and-reports",
@@ -68,6 +75,13 @@
     "title": "ICBD",
     "section": "The ICBDSR",
     "text": "The ICBDSR"
+  },
+  {
+    "objectID": "about.html#our-history",
+    "href": "about.html#our-history",
+    "title": "ICBD",
+    "section": "Our history",
+    "text": "Our history"
   },
   {
     "objectID": "about.html#contact",
