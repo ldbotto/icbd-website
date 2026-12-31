@@ -44,10 +44,11 @@ const count = n => n === 1 ? '1 program' : n + ' programs';
 
 document.querySelectorAll('.globe-map').forEach(box => {
   const base = box.dataset.members || '';
-  const pills = Object.entries(REGIONS).map(([k, r]) => `<button type="button" data-g="${k}" aria-pressed="false">${r[0]}</button>`).join('');
+  const pills = '<button type="button" data-g="all" aria-pressed="true">World</button>' + Object.entries(REGIONS).map(([k, r]) => `<button type="button" data-g="${k}" aria-pressed="false">${r[0]}</button>`).join('');
   box.innerHTML = `<div class="ball"><canvas aria-hidden="true"></canvas><div class="pins" role="group" aria-label="Countries with a program. Use the arrow keys to move between them.">${PLACES.map((p, i) => `<button type="button" data-i="${i}" tabindex="${i ? -1 : 0}" aria-label="${p[0]}, ${count(p[4].length)}" title="${p[0]}"></button>`).join('')}</div></div><div class="turn" role="group" aria-label="Turn the globe to a region">${pills}</div><div class="told" role="status"></div>`;
   const cv = box.querySelector('canvas'), cx = cv.getContext('2d'), ball = box.querySelector('.ball'), pins = [...box.querySelectorAll('.pins button')], told = box.querySelector('.told');
-  let lat = 24, lon = -46, z = 1, size = 0, run = 0, region = '', chosen = -1;
+  const HOME = [24, -46, 1]; // the view of the whole globe
+  let [lat, lon, z] = HOME, size = 0, run = 0, region = 'all', chosen = -1;
 
   function draw() {
     const W = ball.clientWidth, d = devicePixelRatio || 1; if (!W) return;
@@ -79,6 +80,7 @@ document.querySelectorAll('.globe-map').forEach(box => {
   const mark = () => { box.querySelectorAll('[data-g]').forEach(b => b.setAttribute('aria-pressed', b.dataset.g === region)); pins.forEach((b, i) => b.classList.toggle('on', i === chosen)); };
   const start = () => { told.innerHTML = '<p><strong>42 programs count these children.</strong> Turn the globe, or choose a region and then a country.</p>'; };
   function toRegion(k) {
+    if (k === 'all') { region = k; chosen = -1; mark(); go(...HOME); return start(); }
     const r = REGIONS[k], P = PLACES.filter(p => p[1] === k); region = k; chosen = -1; mark(); go(r[1], r[2], r[3]);
     told.innerHTML = `<p><strong>${r[0]}: ${count(P.reduce((n, p) => n + p[4].length, 0))}</strong></p><p class="names">${P.map(p => `<button type="button" data-p="${PLACES.indexOf(p)}">${p[0]}</button>`).join('')}</p>`;
   }
