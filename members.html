@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="The 42 birth defect programs of the ICBDSR network, by region: history, coverage, methods and contacts. Search by country or name.">
 
 <title>Members – ICBD</title>
 <style>
@@ -33,7 +34,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-79bb3942e891885f9f7af119cd221462.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-90d70b0fd32c187cfbc2366f2065ba00.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-ffd74634b6ca1c149a6d3a6c2b88a0d0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -53,6 +54,19 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;800&amp;family=Red+Hat+Text:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap">
 
 
+<meta property="og:title" content="Members">
+<meta property="og:description" content="The 42 birth defect programs of the ICBDSR network, by region: history, coverage, methods and contacts. Search by country or name.">
+<meta property="og:image" content="https://www.icbdcenter.org/images/share-icbd.png">
+<meta property="og:site_name" content="ICBD">
+<meta property="og:image:alt" content="ICBD, International Center on Birth Defects. Across borders, from data to care and prevention.">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta name="twitter:title" content="Members">
+<meta name="twitter:description" content="The 42 birth defect programs of the ICBDSR network, by region: history, coverage, methods and contacts. Search by country or name.">
+<meta name="twitter:image" content="https://www.icbdcenter.org/images/share-icbd.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image-height" content="630">
+<meta name="twitter:image-width" content="1200">
 </head>
 
 <body class="nav-fixed fullcontent">
@@ -107,6 +121,9 @@ ul.task-list li input[type="checkbox"] {
 <!-- sidebar -->
 <!-- margin-sidebar -->
 <!-- main -->
+<a class="skip" href="#page">Skip to the content</a>
+<span id="page" tabindex="-1"></span>
+<script>document.body.prepend(document.querySelector('.skip'))</script>
 
 
 
@@ -1356,14 +1373,19 @@ To fill in a program marked "Details to come": copy a complete block and change 
 <script>
 {
   const list = [...document.querySelectorAll('.member')], all = document.getElementById('all'), find = document.getElementById('find'), count = document.getElementById('count');
-  const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const text = new Map(list.map(m => [m, plain(m.textContent)])), regions = [...document.querySelectorAll('.members section')];
+  const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/['.\u2019]/g, '').replace(/[^a-z0-9]+/g, ' ');
+  // other names that people type for a country or program: add more here
+  const also = { 'usa-': 'usa us america american', 'uk-': 'uk britain great british', 'uk-england': 'english', 'uk-wales': 'welsh', 'netherlands': 'holland dutch', 'czech': 'czechia', 'slovak': 'slovakia', 'south-america': 'brazil brasil latin latinoamerica eclamc', 'mexico': 'mejico', 'spain': 'espana spanish', 'italy': 'italia italian', 'france': 'french', 'germany': 'deutschland german', 'japan': 'japanese', 'canada': 'canadian', 'saudi': 'ksa', 'new-zealand': 'nz aotearoa', 'australia-western': 'perth wa', 'usa-atlanta': 'georgia cdc', 'iran': 'persia' };
+  const names = new Map(list.map(m => [m, ' ' + plain([...m.querySelector('.who').children].map(e => e.textContent).join(' ') + ' ' + Object.keys(also).filter(k => m.id.startsWith(k)).map(k => also[k]).join(' ')) + ' ']));
+  const text = new Map(list.map(m => [m, ' ' + plain(m.textContent)])), regions = [...document.querySelectorAll('.members section')];
   document.querySelector('.find').hidden = false;
   find.oninput = () => {
-    const w = plain(find.value).split(/\s+/).filter(Boolean); let n = 0;
-    list.forEach(m => { const ok = w.every(x => text.get(m).includes(x)); m.hidden = !ok; n += ok; });
+    // whole words in the names first, then beginnings of words, then the full text
+    const w = plain(find.value.replace(/\bu\.?\s?s\.?(\s?a\.?)?(?![a-z])/i, 'usa').replace(/\bu\.?\s?k\.?(?![a-z])/i, 'uk')).split(' ').filter(Boolean); let n = 0;
+    const fit = (map, end = '') => m => w.every(x => map.get(m).includes(' ' + x + end)), test = [fit(names, ' '), fit(names), fit(text)].find(t => list.some(t)) || fit(text);
+    list.forEach(m => { const ok = test(m); m.hidden = !ok; n += ok; });
     regions.forEach(r => { r.hidden = !r.querySelector('.member:not([hidden])'); });
-    count.textContent = w.length ? (n === 1 ? '1 program' : n + ' programs') : '';
+    count.textContent = w.length ? (n === 0 ? 'No program found. Try the name of a country.' : n === 1 ? '1 program' : n + ' programs') : '';
   };
   const label = () => { all.textContent = document.querySelector('details.member:not([open])') ? 'Open all' : 'Close all'; };
   all.onclick = () => { const open = all.textContent === 'Open all'; list.forEach(m => { m.open = open; }); label(); };
@@ -1385,9 +1407,12 @@ To fill in a program marked "Details to come": copy a complete block and change 
   <div>
     <img class="own" src="images/icbd-logo/icbd-logo-full-name.svg" width="526" height="100" alt="International Center on Birth Defects (ICBD)">
     <p><a href="mailto:centre@icbdsr.org">centre@icbdsr.org</a><br><a href="https://www.icbdsr.org">www.icbdsr.org</a></p>
+    <p>Is something missing or unclear? <a class="feedback" href="mailto:centre@icbdsr.org?subject=ICBD%20website">Tell us</a></p>
     <p>This website gives general information for professionals. It is not medical advice.</p>
   </div>
 </footer>
+<script>document.querySelector('.feedback').href += encodeURIComponent(': ' + document.title.replace(/ . ICBD$/, ''))</script>
+<script async="" src="./stats.js"></script>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {

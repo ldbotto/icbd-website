@@ -249,3 +249,6 @@ button.baby:hover:not(:disabled){background:#ffe1e6}.baby[aria-pressed=true]{bac
 .hero svg.k{background:#eef4f5;border-radius:7px;width:30px;height:30px;padding:2px}.hero .legend .k.baby{width:28px;height:28px}
 /* first page: below 1200px the map takes the whole column, so that the markers do not cover the hospitals */
 @media(min-width:680px) and (max-width:1199px){.land .mapq{grid-template:'t' auto 'p' auto 'r' auto/minmax(0,1fr)}.land .mapq .mapbox{max-width:400px;margin:0}.land .legend{grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}}
+
+footer .more{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:16px;font-weight:700;margin-bottom:20px}footer .more a{padding:8px 0}
+.hero .cap a,.land .dim a,.hero p a:not(.btn){color:inherit}

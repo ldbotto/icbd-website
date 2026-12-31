@@ -5,6 +5,15 @@
 <title>Look, Link, Prevent: case studies in birth defects</title>
 <meta name="description" content="Free interactive case studies in birth defects surveillance, adapted by the International Center on Birth Defects (ICBD) from the 2024 WHO facilitator’s guide.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ICBD">
+<meta property="og:title" content="Look, Link, Prevent">
+<meta property="og:description" content="Follow fictional case studies from the first finding to prevention. Free practice, alone or with a group, from the International Center on Birth Defects.">
+<meta property="og:url" content="https://www.icbdcenter.org/apps/look-link-prevent/">
+<meta property="og:image" content="https://www.icbdcenter.org/images/share-look.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="img/look-favicon.svg">
 <link rel="apple-touch-icon" href="img/look-favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,9 +31,10 @@
 <footer>
   <div class="hem"></div>
   <div class="wrap">
+    <p class="more"><a href="https://www.icbdcenter.org/">ICBD website</a> <a href="https://www.icbdcenter.org/tools.html">More tools from ICBD</a> <a href="mailto:centre@icbdsr.org?subject=Feedback%20on%20Look%2C%20Link%2C%20Prevent">Send feedback</a></p>
     <img class="logo" src="img/icbdsr-logo.png" width="500" height="120" alt="International Clearinghouse for Birth Defects Surveillance and Research">
     <p>ICBD is the Study Center of the International Clearinghouse for Birth Defects Surveillance and Research (ICBDSR).</p>
-    <p><strong>Adapted by the International Center on Birth Defects (ICBD), 2027</strong>, from <em>Birth defects surveillance training: facilitator’s guide, second edition</em>. Geneva: World Health Organization; 2024. Licence: <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/igo">CC BY-NC-SA 3.0 IGO</a>. This adaptation is shared under the same licence.</p>
+    <p><strong>Adapted by the International Center on Birth Defects (ICBD), 2027</strong>, from <a href="https://www.icbdcenter.org/documents/bd_surv_tlkt_3_facilitator_guide_2ed__eng.pdf"><em>Birth defects surveillance training: facilitator’s guide, second edition</em></a>. Geneva: World Health Organization; 2024. Licence: <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/igo">CC BY-NC-SA 3.0 IGO</a>. This adaptation is shared under the same licence.</p>
     <p>This is an adaptation of an original work by the World Health Organization (WHO). Views and opinions expressed in the adaptation are the sole responsibility of its authors and are not endorsed by WHO or CDC. Babies, families, places and records in the exercises are fictional. For training only, not for the care of patients.</p>
   </div>
 </footer>
@@ -35,5 +45,9 @@
 <script src="content-cases.js"></script>
 <script src="core.js"></script>
 <script src="app.js"></script>
+<script>
+/* visitor count, only on the ICBD websites: see stats.js there */
+if (/(^|\.)icbdcenter\.org$/.test(location.hostname)) document.head.append(Object.assign(document.createElement('script'), { src: 'https://www.icbdcenter.org/stats.js', async: true }));
+</script>
 </body>
 </html>
