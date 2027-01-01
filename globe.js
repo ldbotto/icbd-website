@@ -1,4 +1,4 @@
-/* The globe with the 42 programs (Home and Members pages).
+/* The globe with the 43 programs listed so far (Home and Members pages).
    PLACES: name, region, latitude, longitude, programs [id on the Members page, short name].
    Positions are approximate: some are moved a little so that neighbors do not overlap.
    LAND: 1-degree grid of the Natural Earth map (public domain), row by row from the north,
@@ -14,7 +14,7 @@ const PLACES = [
   ['Costa Rica', 'la', 10, -84.2, [['costa-rica', 'CREC']]],
   ['Colombia', 'la', 4.3, -75, [['colombia-bogota', 'Bogotá'], ['colombia-cali', 'Cali']]],
   ['South America, several countries', 'la', -13, -57, [['south-america-eclamc', 'ECLAMC']]],
-  ['Chile', 'la', -35.4, -71.6, [['chile-maule', 'Maule']]],
+  ['Chile', 'la', -35.4, -71.6, [['chile-renach', 'RENACH'], ['chile-maule', 'Maule']]],
   ['Argentina', 'la', -34.8, -61, [['argentina-renac', 'RENAC']]],
   ['Norway', 'eu', 60.6, 8.2, [['norway', 'MBRN']]],
   ['Sweden', 'eu', 59.8, 15.6, [['sweden', 'National register']]],
