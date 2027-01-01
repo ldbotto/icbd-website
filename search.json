@@ -119,8 +119,15 @@
     "text": "Accessibility\n\nOur aim\nWe want everyone to be able to use this website, on a phone or a computer, with a keyboard or a screen reader. We use the international guidelines WCAG 2.2, level AA, as our goal.\n\n\nWhat may be difficult\nSome documents are PDF or PowerPoint files, and may be hard to use with a screen reader. Some training questions use drawings. Websites that we link to may work differently.\n\n\nTell us\nIf you cannot read or use something, write to centre@icbdsr.org. Tell us the page and the problem, and we will try to send you the information in another way."
   },
   {
-    "objectID": "about.html#what-we-do",
-    "href": "about.html#what-we-do",
+    "objectID": "about.html#team",
+    "href": "about.html#team",
+    "title": "About ICBD",
+    "section": "Meet the team",
+    "text": "Meet the team\nWe are geneticists, epidemiologists and a data scientist. We work from the University of Utah and from Argentina’s national birth defect network.\n\n\nLorenzo Botto, MD\nDirector. Medical and biochemical geneticist, and epidemiologist\nUniversity of Utah\nIn the clinic, he focuses on rare and undiagnosed diseases, metabolic disorders and skeletal dysplasias. Outside the clinic, he develops training tools and workshops for birth defect monitoring, data visualization and storytelling with data.\n\n\nMarcia Feldkamp, PA, PhD\nEpidemiologist\nUniversity of Utah\nShe is an expert in the epidemiology and embryology of congenital anomalies, with a special interest in gastroschisis.\n\n\nMatthew Reeder, PhD\nEpidemiologist\nUniversity of Utah\nHis expertise includes congenital anomalies and fertility. He studies related health conditions and outcomes throughout life in people with congenital anomalies, in particular congenital heart defects and spina bifida.\n\n\nSergey Krikov, MS\nData scientist\nUniversity of Utah\nHe has extensive expertise in managing, curating, analyzing and mining data, including large, linked and complex health databases.\n\n\nMichael Larsen, MD\nResident in pediatrics and medical genetics\nUniversity of Utah\nHe is completing the combined residency in pediatrics and medical genetics. With his clinical expertise, he brings experience in applying artificial intelligence and computational tools to health data.\n\n\nBoris Groisman, MD\nMedical geneticist. Director of RENAC\nNational Network of Congenital Anomalies of Argentina\nHe directs and manages RENAC. He also works to improve training and skills in low- and middle-income countries, the quality of data, and the way data are shared and shown."
+  },
+  {
+    "objectID": "about.html#work",
+    "href": "about.html#work",
     "title": "About ICBD",
     "section": "What we do",
     "text": "What we do\nWe work so that every child with a congenital condition is seen, and every health worker is prepared to help.\n\n\nWe work with the programs\nThe birth defect programs of the ICBDSR hold the data, the experience and the local knowledge. As the network’s Study Center, we support their work and learn from it.\n\n\nWe help show the impact\nThe programs’ data reveal how often congenital conditions occur across countries. We help make that work visible and useful. Our tool PEACE estimates how many cases could be prevented.\n\n\nWe build knowledge and skills\nOur online course, in English and Spanish, covers surveillance and prevention. With Spot, Describe, Code, health workers practice recognizing, describing and coding the conditions they see in newborns."
@@ -133,8 +140,8 @@
     "text": "The ICBDSR"
   },
   {
-    "objectID": "about.html#our-history",
-    "href": "about.html#our-history",
+    "objectID": "about.html#history",
+    "href": "about.html#history",
     "title": "About ICBD",
     "section": "Our history",
     "text": "Our history"
